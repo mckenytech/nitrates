@@ -5,6 +5,8 @@ import type {
   MyNitroTestMethods,
 } from './specs/my-nitro-test.nitro'
 
+// Export crash test types
+export type { Vec2Handle, TestObject, TestRunner } from './specs/CrashTest.nitro'
 
 export const MyNitroTest = getHostComponent<MyNitroTestProps, MyNitroTestMethods>(
   'MyNitroTest',

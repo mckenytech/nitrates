@@ -16,6 +16,15 @@
     "MyNitroTest": {
       "swift": "HybridMyNitroTest",
       "kotlin": "HybridMyNitroTest"
+    },
+    "Vec2Handle": {
+      "cpp": "HybridVec2Handle"
+    },
+    "TestObject": {
+      "cpp": "HybridTestObject"
+    },
+    "TestRunner": {
+      "cpp": "HybridTestRunner"
     }
   },
   "ignorePaths": [
